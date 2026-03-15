@@ -1,0 +1,92 @@
+<!doctype html>
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <title>Моё мнение</title>
+    <meta charset="utf-8" />
+  </head>
+  <body>
+    <h1>Топ 5 комедий</h1>
+    <div class="movies">
+      <div class="movie">
+        <h2>Очень страшное кино с 1 по 5 часть</h2>
+        <img src="scary.jpg" alt="movie" title="Под бухич" />
+        <button
+          onclick="watchTrailer('https://www.youtube.com/embed/yR3ECoK3inI')"
+        >
+          Трейлер
+        </button>
+        <button
+          onclick="showDescription('Комедийная пародия на фильмы ужасов.')"
+        >
+          Описание
+        </button>
+      </div>
+      <div class="movie">
+        <h2>Мальчишник в Вегасе</h2>
+        <img src="vegas.jpeg" alt="movie" title="Стана любимый фильм" />
+        <button
+          onclick="watchTrailer('https://www.youtube.com/embed/m0PgxVqZLvU')"
+        >
+          Трейлер
+        </button>
+        <button onclick="showDescription('Комедия про друзей в Вегасе.')">
+          Описание
+        </button>
+      </div>
+      <div class="movie">
+        <h2>Дом с паранормальными явлениями 2 части</h2>
+        <img src="дом.webp" alt="movie" title="Под генджубесом" />
+        <button
+          onclick="watchTrailer('https://www.youtube.com/embed/11gTIjKXjMk')"
+        >
+          Трейлер
+        </button>
+        <button onclick="showDescription('Комедия про дом с призраком.')">
+          Описание
+        </button>
+      </div>
+      <div class="movie">
+        <h2>Суперфорсаж</h2>
+        <img src="hq720.jpg" alt="movie" title="Смотрели 1000 раз" />
+        <button
+          onclick="watchTrailer('https://www.youtube.com/embed/-to5__xB0Nk')"
+        >
+          Трейлер
+        </button>
+        <button
+          onclick="showDescription('Пародийная комедия на фильм форсаж.')"
+        >
+          Описание
+        </button>
+      </div>
+      <div class="movie">
+        <h1>Проэкт X</h1>
+        <img src="x.jpg" alt="movie" class="small" title="Топ 1 у стана" />
+        <button
+          onclick="watchTrailer('https://www.youtube.com/embed/IjHin51ToYw')"
+        >
+          Трейлер
+        </button>
+        <button onclick="showDescription('Комедия про вечеринку подростков.')">
+          Описание
+        </button>
+      </div>
+    </div>
+    <div id="trailerModal">
+      <div class="trailerContent">
+        <iframe
+          id="trailerFrame"
+          width="560"
+          height="315"
+          src=""
+          frameborder="0"
+          allowfullscreen
+        ></iframe>
+        <button onclick="closeTrailer()">Закрыть</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
